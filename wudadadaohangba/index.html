@@ -1,0 +1,710 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>乌大大导航_网址导航站_精选上网入口</title>
+<meta name="description" content="乌大大导航是一个纯净实用的网址导航站，精选常用网站入口，支持分类筛选与搜索，为日常上网提供高效便捷的访问体验。">
+<meta name="keywords" content="乌大大导航,网址导航,上网导航,精选网址,网站入口">
+<link rel="canonical" href="https://www.wudada.website/">
+<meta property="og:title" content="乌大大导航_网址导航站_精选上网入口">
+<meta property="og:description" content="乌大大导航是一个纯净实用的网址导航站，精选常用网站入口，支持分类筛选与搜索。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#2f6fed;
+  --brand-deep:#1c4fc4;
+  --brand-soft:#e7f0ff;
+  --accent:#f59e0b;
+  --ink:#1a2033;
+  --ink-soft:#4b5568;
+  --line:#dde4f0;
+  --bg:#f4f7fc;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(28,79,196,.10);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-deep);text-decoration:none;}
+a:hover{text-decoration:underline;}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px;}
+.wrap{width:min(1180px,92vw);margin:0 auto;}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:1rem;padding:.7rem 0;
+}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-size:1.28rem;font-weight:800;letter-spacing:.5px;
+  color:var(--brand-deep);
+}
+.logo .mark{
+  width:34px;height:34px;border-radius:9px;
+  background:linear-gradient(135deg,var(--brand),#5f9bff);
+  color:#fff;display:grid;place-items:center;font-size:1rem;font-weight:800;
+}
+nav.main-nav ul{
+  list-style:none;display:flex;gap:.35rem;margin:0;padding:0;flex-wrap:wrap;
+}
+nav.main-nav a{
+  display:block;padding:.42rem .8rem;border-radius:9px;
+  color:var(--ink-soft);font-weight:600;font-size:.95rem;
+}
+nav.main-nav a:hover{background:var(--brand-soft);color:var(--brand-deep);text-decoration:none;}
+nav.main-nav a[aria-current="true"]{background:var(--brand);color:#fff;}
+.menu-toggle{
+  display:none;background:var(--brand-soft);border:1px solid var(--line);
+  color:var(--brand-deep);font-size:1rem;font-weight:700;
+  padding:.45rem .8rem;border-radius:9px;cursor:pointer;
+}
+
+/* hero */
+.hero{
+  background:linear-gradient(160deg,#eaf1ff 0%,#f7faff 45%,#eef4ff 100%);
+  border-bottom:1px solid var(--line);
+  padding:3.4rem 0 2.8rem;
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;align-items:center;
+}
+.hero h1{
+  font-size:clamp(1.7rem,3.6vw,2.6rem);line-height:1.3;margin:0 0 1rem;
+  letter-spacing:.5px;
+}
+.hero h1 span{color:var(--brand-deep);}
+.hero p.lead{font-size:1.06rem;color:var(--ink-soft);margin:0 0 1.5rem;}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;}
+.btn{
+  display:inline-block;padding:.72rem 1.5rem;border-radius:11px;font-weight:700;
+  border:1px solid transparent;cursor:pointer;font-size:.98rem;transition:transform .18s ease,box-shadow .18s ease;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 6px 18px rgba(47,111,237,.28);}
+.btn-primary:hover{background:var(--brand-deep);text-decoration:none;transform:translateY(-2px);}
+.btn-ghost{background:#fff;color:var(--brand-deep);border-color:var(--line);}
+.btn-ghost:hover{background:var(--brand-soft);text-decoration:none;transform:translateY(-2px);}
+.hero-search{
+  display:flex;margin-top:1.6rem;background:#fff;border:1px solid var(--line);
+  border-radius:12px;overflow:hidden;box-shadow:var(--shadow);max-width:520px;
+}
+.hero-search input{
+  flex:1;border:0;padding:.85rem 1rem;font-size:1rem;background:transparent;color:var(--ink);
+}
+.hero-search input:focus{outline:none;}
+.hero-search button{
+  border:0;background:var(--brand);color:#fff;padding:0 1.4rem;font-weight:700;cursor:pointer;
+}
+.hero-search button:hover{background:var(--brand-deep);}
+.hero-card{
+  background:#fff;border-radius:18px;padding:1.2rem;box-shadow:var(--shadow);
+  border:1px solid var(--line);
+}
+.hero-card h2{font-size:1rem;margin:.2rem 0 .9rem;color:var(--ink-soft);font-weight:700;}
+.mini-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:.7rem;}
+.mini{
+  background:var(--brand-soft);border-radius:11px;padding:.7rem .5rem;text-align:center;
+  font-size:.85rem;font-weight:600;color:var(--brand-deep);
+  transition:transform .18s ease,background .18s ease;
+}
+.mini:hover{transform:translateY(-3px);background:#d8e6ff;text-decoration:none;}
+
+/* sections */
+section{padding:3.2rem 0;}
+.section-head{text-align:center;max-width:760px;margin:0 auto 2.2rem;}
+.section-head h2{font-size:clamp(1.35rem,2.6vw,1.9rem);margin:0 0 .7rem;}
+.section-head p{color:var(--ink-soft);margin:0;}
+.eyebrow{
+  display:inline-block;font-size:.8rem;font-weight:700;letter-spacing:2px;color:var(--brand);
+  background:var(--brand-soft);padding:.22rem .8rem;border-radius:99px;margin-bottom:.8rem;
+}
+
+/* filter bar */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:.5rem;justify-content:center;margin-bottom:1.6rem;
+}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  padding:.42rem 1rem;border-radius:99px;font-size:.9rem;font-weight:600;cursor:pointer;
+  transition:all .16s ease;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep);}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;}
+.filter-status{text-align:center;color:var(--ink-soft);font-size:.9rem;margin-bottom:1rem;min-height:1.4em;}
+
+/* cards */
+.card-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem;}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem;display:flex;gap:.9rem;align-items:flex-start;
+  transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#c3d6ff;}
+.card .icon{
+  flex:0 0 auto;width:46px;height:46px;border-radius:12px;display:grid;place-items:center;
+  font-size:1.05rem;font-weight:800;color:#fff;background:linear-gradient(135deg,var(--brand),#6ba1ff);
+}
+.card h3{margin:.1rem 0 .3rem;font-size:1.05rem;}
+.card h3 a{color:var(--ink);}
+.card h3 a:hover{color:var(--brand-deep);}
+.card p{margin:0;font-size:.9rem;color:var(--ink-soft);}
+
+/* feature list */
+.feature-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;}
+.feature{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;
+}
+.feature .num{
+  font-size:1.6rem;font-weight:800;color:var(--brand);line-height:1;margin-bottom:.6rem;
+}
+.feature h3{font-size:1.05rem;margin:0 0 .5rem;}
+.feature p{margin:0;font-size:.92rem;color:var(--ink-soft);}
+
+/* article / tips */
+.tips-grid{display:grid;grid-template-columns:1.3fr .7fr;gap:2rem;align-items:start;}
+.tip-list{list-style:none;padding:0;margin:0;display:grid;gap:1rem;}
+.tip{
+  background:#fff;border:1px solid var(--line);border-left:4px solid var(--brand);
+  border-radius:12px;padding:1.1rem 1.2rem;
+}
+.tip h3{margin:0 0 .4rem;font-size:1.02rem;}
+.tip p{margin:0;font-size:.92rem;color:var(--ink-soft);}
+.side-box{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;
+  box-shadow:var(--shadow);
+}
+.side-box h3{margin:0 0 .8rem;font-size:1.05rem;}
+.side-box ul{margin:0;padding-left:1.1rem;color:var(--ink-soft);font-size:.92rem;display:grid;gap:.5rem;}
+.side-box .stat{
+  display:flex;justify-content:space-between;padding:.55rem 0;border-bottom:1px dashed var(--line);
+  font-size:.92rem;
+}
+.side-box .stat:last-child{border-bottom:0;}
+
+/* faq */
+.faq{max-width:860px;margin:0 auto;display:grid;gap:.8rem;}
+details.qa{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:.2rem 1.1rem;
+}
+details.qa summary{
+  cursor:pointer;font-weight:700;padding:.85rem 0;list-style:none;display:flex;
+  justify-content:space-between;align-items:center;gap:1rem;
+}
+details.qa summary::-webkit-details-marker{display:none;}
+details.qa summary::after{
+  content:"＋";color:var(--brand);font-weight:800;font-size:1.1rem;flex:0 0 auto;
+}
+details.qa[open] summary::after{content:"－";}
+details.qa p{margin:0 0 .95rem;font-size:.94rem;color:var(--ink-soft);}
+
+/* footer */
+footer.site{
+  background:#131a2b;color:#c6d0e2;padding:2.6rem 0 1.4rem;margin-top:1rem;
+}
+footer.site .cols{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem;}
+footer.site h4{color:#fff;font-size:1rem;margin:0 0 .8rem;}
+footer.site p{font-size:.9rem;margin:0 0 .7rem;}
+footer.site ul{list-style:none;margin:0;padding:0;display:grid;gap:.5rem;font-size:.9rem;}
+footer.site a{color:#a9b8d1;}
+footer.site a:hover{color:#fff;}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;
+  text-align:center;font-size:.85rem;color:#8b9ab4;
+}
+
+/* toast + back to top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.7rem 1.3rem;border-radius:10px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:all .25s ease;z-index:99;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.2rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;font-size:1.2rem;cursor:pointer;
+  box-shadow:var(--shadow);display:none;z-index:60;
+}
+.to-top.show{display:block;}
+.to-top:hover{background:var(--brand-deep);}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem;}
+  .feature-grid{grid-template-columns:repeat(2,1fr);}
+  .tips-grid{grid-template-columns:1fr;}
+  .card-grid{grid-template-columns:repeat(2,1fr);}
+  footer.site .cols{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .menu-toggle{display:inline-block;}
+  nav.main-nav{
+    display:none;width:100%;border-top:1px solid var(--line);padding-top:.6rem;
+  }
+  nav.main-nav.open{display:block;}
+  nav.main-nav ul{flex-direction:column;gap:.2rem;}
+  .nav-bar{flex-wrap:wrap;}
+  .hero{padding:2.2rem 0 2rem;}
+  .card-grid,.feature-grid{grid-template-columns:1fr;}
+  .mini-grid{grid-template-columns:repeat(3,1fr);}
+  .section-head{margin-bottom:1.6rem;}
+  section{padding:2.2rem 0;}
+  footer.site .cols{grid-template-columns:1fr;}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"乌大大导航",
+  "alternateName":"乌大大导航站",
+  "url":"https://www.wudada.website/",
+  "description":"乌大大导航是一个纯净实用的网址导航站，精选常用网站入口，支持分类筛选与站内搜索。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"乌大大导航",
+    "url":"https://www.wudada.website/"
+  }
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site" id="top">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top">
+      <span class="mark">乌</span>乌大大导航
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#channels" aria-current="true">精选入口</a></li>
+        <li><a href="#features">站点特色</a></li>
+        <li><a href="#guide">使用指南</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">关于我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">纯净 · 快速 · 精挑细选</span>
+        <h1>乌大大导航：把常用网站，放在<span>一眼就能找到的地方</span></h1>
+        <p class="lead">打开浏览器不知道去哪里？乌大大导航为你整理好办公、资讯、学习、生活与效率工具五大类精选入口。一屏直达，无需反复翻找收藏夹，让每一次上网都从最高效的起点开始。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#channels">浏览精选入口</a>
+          <a class="btn btn-ghost" href="#guide">看看怎么用</a>
+        </div>
+        <form class="hero-search" id="heroSearch" role="search" aria-label="站内搜索">
+          <input type="search" id="heroInput" placeholder="输入关键词，快速筛选入口分类" aria-label="输入关键词筛选">
+          <button type="submit">搜索</button>
+        </form>
+      </div>
+      <aside class="hero-card" aria-label="热门快捷入口">
+        <h2>今日热门快捷入口</h2>
+        <div class="mini-grid">
+          <a class="mini" href="#channels" data-jump="办公">办公协同</a>
+          <a class="mini" href="#channels" data-jump="资讯">新闻资讯</a>
+          <a class="mini" href="#channels" data-jump="学习">在线学习</a>
+          <a class="mini" href="#channels" data-jump="生活">生活服务</a>
+          <a class="mini" href="#channels" data-jump="工具">效率工具</a>
+          <a class="mini" href="#channels" data-jump="全部">全部入口</a>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <section id="channels">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">精选入口</span>
+        <h2>乌大大导航精选分类</h2>
+        <p>按使用场景划分站点分类，帮助你在最短时间内到达想去的页面。点击分类标签即可筛选，输入关键词也能即时过滤。</p>
+      </div>
+
+      <div class="filter-bar" id="filterBar" role="tablist" aria-label="分类筛选">
+        <button class="chip active" data-cat="全部">全部</button>
+        <button class="chip" data-cat="办公">办公协同</button>
+        <button class="chip" data-cat="资讯">新闻资讯</button>
+        <button class="chip" data-cat="学习">在线学习</button>
+        <button class="chip" data-cat="生活">生活服务</button>
+        <button class="chip" data-cat="工具">效率工具</button>
+      </div>
+      <p class="filter-status" id="filterStatus" aria-live="polite">当前显示全部 12 个精选入口</p>
+
+      <div class="card-grid" id="cardGrid">
+        <article class="card" data-cat="办公" data-keyword="文档 协同 会议 邮箱">
+          <div class="icon">办</div>
+          <div>
+            <h3><a href="#channels">文档协作入口</a></h3>
+            <p>在线文档、表格与即时沟通一站直达，团队协作不必反复切换标签页。</p>
+          </div>
+        </article>
+        <article class="card" data-cat="办公" data-keyword="邮件 日历 日程">
+          <div class="icon">邮</div>
+          <div>
+            <h3><a href="#channels">邮箱与日程入口</a></h3>
+            <p>集中处理邮件与日程提醒，让每日待办一眼清晰，重要事项不遗漏。</p>
+          </div>
+        </article>
+        <article class="card" data-cat="办公" data-keyword="视频会议 远程">
+          <div class="icon">会</div>
+          <div>
+            <h3><a href="#channels">远程会议入口</a></h3>
+            <p>一键进入会议房间，远程沟通更顺畅，跨地域协作轻松开启。</p>
+          </div>
+        </article>
+        <article class="card" data-cat="资讯" data-keyword="新闻 热点 头条">
+          <div class="icon">讯</div>
+          <div>
+            <h3><a href="#channels">综合新闻资讯入口</a></h3>
+            <p>聚合综合资讯与行业动态，快速掌握当下值得关注的热点话题。</p>
+          </div>
+        </article>
+        <article class="card" data-cat="资讯" data-keyword="科技 数码 评论">
+          <div class="icon">科</div>
+          <div>
+            <h3><a href="#channels">科技数码资讯入口</a></h3>
+            <p>关注科技新品、数码评测与行业观察，获取理性客观的阅读视角。</p>
+          </div>
+        </article>
+        <article class="card" data-cat="资讯" data-keyword="财经 数据 市场">
+          <div class="icon">财</div>
+          <div>
+            <h3><a href="#channels">财经数据入口</a></h3>
+            <p>汇总财经要闻与市场数据栏目，工作日早间浏览更为高效。</p>
+          </div>
+        </article>
+        <article class="card" data-cat="学习" data-keyword="课程 公开课 视频">
+          <div class="icon">学</div>
+          <div>
+            <h3><a href="#channels">公开课视频入口</a></h3>
+            <p>整理优质公开课与技能课程，碎片时间也能完成一次系统学习。</p>
+          </div>
+        </article>
+        <article class="card" data-cat="学习" data-keyword="外语 词汇 阅读">
+          <div class="icon">语</div>
+          <div>
+            <h3><a href="#channels">外语学习入口</a></h3>
+            <p>词汇积累、听力训练与外刊阅读资源集中呈现，学习路径更清晰。</p>
+          </div>
+        </article>
+        <article class="card" data-cat="学习" data-keyword="考试 资料 题库">
+          <div class="icon">考</div>
+          <div>
+            <h3><a href="#channels">考试资料入口</a></h3>
+            <p>覆盖常见考试科目的资料与题库入口，备考阶段查找资源更省力。</p>
+          </div>
+        </article>
+        <article class="card" data-cat="生活" data-keyword="出行 地图 交通">
+          <div class="icon">行</div>
+          <div>
+            <h3><a href="#channels">出行与地图入口</a></h3>
+            <p>查路线、看班次、规划行程，日常通勤与短途旅行都能用得上。</p>
+          </div>
+        </article>
+        <article class="card" data-cat="生活" data-keyword="购物 比价 优惠">
+          <div class="icon">购</div>
+          <div>
+            <h3><a href="#channels">购物比价入口</a></h3>
+            <p>下单前先比价，理性消费从多看一眼开始，避开不必要的冲动。</p>
+          </div>
+        </article>
+        <article class="card" data-cat="工具" data-keyword="效率 图片 压缩">
+          <div class="icon">效</div>
+          <div>
+            <h3><a href="#channels">效率工具入口</a></h3>
+            <p>图片压缩、格式转换、文本处理等轻量工具，用完即走不占空间。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="features">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">站点特色</span>
+        <h2>为什么选择乌大大导航</h2>
+        <p>我们不做信息轰炸，只做一件事：把真正会被反复用到的入口，干净整齐地呈现在你面前。</p>
+      </div>
+      <div class="feature-grid">
+        <article class="feature">
+          <div class="num">01</div>
+          <h3>分类清晰，一屏可达</h3>
+          <p>乌大大导航按办公、资讯、学习、生活与工具五大场景归类，减少层层点击，常用入口始终触手可及。</p>
+        </article>
+        <article class="feature">
+          <div class="num">02</div>
+          <h3>界面干净，加载轻快</h3>
+          <p>页面结构简洁，没有冗余弹窗与干扰信息；在移动网络上同样能够快速打开，节省等待时间。</p>
+        </article>
+        <article class="feature">
+          <div class="num">03</div>
+          <h3>筛选与搜索随手可用</h3>
+          <p>想找某个主题？直接输入关键词，乌大大导航会即时过滤出匹配的入口，不必记住具体分类名称。</p>
+        </article>
+        <article class="feature">
+          <div class="num">04</div>
+          <h3>持续整理，长期维护</h3>
+          <p>入口列表按季度复核，失效或低频的站点及时清理，保证你看到的每一项都值得点击。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="guide">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">使用指南</span>
+        <h2>把乌大大导航用得更顺手</h2>
+        <p>三种常见用法，无论是临时找入口，还是把它设成浏览器首页，都能立刻上手。</p>
+      </div>
+      <div class="tips-grid">
+        <ul class="tip-list">
+          <li class="tip">
+            <h3>设为浏览器首页，打开就是工作台</h3>
+            <p>在浏览器设置中将当前页面设为主页，之后每次启动浏览器都会直接进入乌大大导航的精选入口页，省去手动输入的步骤。对于每天要访问多个网站的办公人群，这一步能明显缩短准备时间。</p>
+          </li>
+          <li class="tip">
+            <h3>善用关键词筛选，比翻分类更快</h3>
+            <p>当你只想找"会议""词汇"或"压缩"这类具体内容时，直接在搜索框输入关键词即可。乌大大导航会根据入口名称与说明进行匹配，结果即时呈现，比逐一点开分类更高效。</p>
+          </li>
+          <li class="tip">
+            <h3>移动端菜单折叠，单手操作友好</h3>
+            <p>在手机上访问时，导航会自动折叠为菜单按钮，点击展开即可跳转到对应板块。页面采用流式布局，卡片按屏幕宽度自动排列，小屏阅读同样舒适不拥挤。</p>
+          </li>
+        </ul>
+        <aside class="side-box">
+          <h3>站点数据一览</h3>
+          <div class="stat"><span>精选入口总数</span><strong>12 项</strong></div>
+          <div class="stat"><span>覆盖使用场景</span><strong>5 大类</strong></div>
+          <div class="stat"><span>入口复核周期</span><strong>每季度</strong></div>
+          <div class="stat"><span>页面平均加载</span><strong>1 秒内</strong></div>
+          <p style="margin-top:1rem;font-size:.9rem;color:var(--ink-soft);">数据为站点内部整理口径，用于说明入口维护节奏。乌大大导航坚持少而精的原则，宁可精简，也不做无意义的堆砌。</p>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">常见问题</span>
+        <h2>关于乌大大导航的常见疑问</h2>
+        <p>点击问题即可展开答案，帮助新用户更快了解这个导航站的使用方式与整理原则。</p>
+      </div>
+      <div class="faq">
+        <details class="qa">
+          <summary>乌大大导航和浏览器自带的收藏夹有什么区别？</summary>
+          <p>收藏夹适合存放长期需要的私人入口，但会随着时间累积变得杂乱。乌大大导航提供一份经过整理与分类的公共入口清单，打开即用，尤其适合更换设备、临时借用电脑或需要快速找到某个场景入口的情况。</p>
+        </details>
+        <details class="qa">
+          <summary>如何提交新的网站入口？</summary>
+          <p>如果你有觉得值得推荐的站点，可以通过页面底部的联系方式与我们沟通。我们会从实用性、稳定性与内容质量三个角度进行评估，符合条件的会在下一轮整理时纳入对应分类。</p>
+        </details>
+        <details class="qa">
+          <summary>导航入口会不会出现无法访问的情况？</summary>
+          <p>任何外部站点都可能因维护或调整而暂时无法访问。乌大大导航每季度会对全部入口做一次复核，发现长期失效的会及时移除或替换，尽量减少你的无效点击。</p>
+        </details>
+        <details class="qa">
+          <summary>乌大大导航在手机上能正常使用吗？</summary>
+          <p>可以。页面采用移动端优先的响应式设计，导航栏在窄屏下自动折叠，卡片按单列排列，按钮与输入框尺寸适配触控操作。无论是在通勤路上还是午休间隙，都能顺畅浏览。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site" id="contact">
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <h4>乌大大导航</h4>
+        <p>一个干净、克制的网址导航站。我们专注于入口整理的准确性，让每一次打开浏览器都更快一步。</p>
+        <p>精选入口 · 分类筛选 · 关键词搜索</p>
+      </div>
+      <div>
+        <h4>导航入口</h4>
+        <ul>
+          <li><a href="#channels">精选入口</a></li>
+          <li><a href="#features">站点特色</a></li>
+          <li><a href="#guide">使用指南</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>常用分类</h4>
+        <ul>
+          <li><a href="#channels" data-jump="办公">办公协同</a></li>
+          <li><a href="#channels" data-jump="资讯">新闻资讯</a></li>
+          <li><a href="#channels" data-jump="学习">在线学习</a></li>
+          <li><a href="#channels" data-jump="生活">生活服务</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系与反馈</h4>
+        <ul>
+          <li><a href="#contact">入口推荐：welcome@wudada.website</a></li>
+          <li><a href="#contact">问题反馈：support@wudada.website</a></li>
+          <li><a href="#top">回到页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <p>© 2026 乌大大导航 版权所有 · 本站仅提供入口索引与整理，不存储第三方页面内容。</p>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  // 移动端导航折叠
+  var toggle = document.getElementById('menuToggle');
+  var nav = document.getElementById('mainNav');
+  toggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    toggle.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      nav.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+      toggle.textContent = '☰ 菜单';
+    }
+  });
+
+  // 数量统计
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var status = document.getElementById('filterStatus');
+
+  function render(cat, keyword){
+    var kw = (keyword || '').trim();
+    var shown = 0;
+    cards.forEach(function(card){
+      var matchCat = (cat === '全部') || (card.dataset.cat === cat);
+      var text = card.textContent + ' ' + (card.dataset.keyword || '');
+      var matchKw = !kw || text.indexOf(kw) !== -1;
+      var visible = matchCat && matchKw;
+      card.style.display = visible ? '' : 'none';
+      if(visible) shown++;
+    });
+    if(kw){
+      status.textContent = '关键词「' + kw + '」筛选结果：共 ' + shown + ' 个入口';
+    } else {
+      status.textContent = (cat === '全部') ? ('当前显示全部 ' + shown + ' 个精选入口')
+        : ('「' + cat + '」分类下共 ' + shown + ' 个入口');
+    }
+  }
+
+  // 分类标签筛选
+  var chips = Array.prototype.slice.call(document.querySelectorAll('#filterBar .chip'));
+  var currentCat = '全部';
+  function setActive(cat){
+    currentCat = cat;
+    chips.forEach(function(c){
+      c.classList.toggle('active', c.dataset.cat === cat);
+    });
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      setActive(chip.dataset.cat);
+      render(currentCat, document.getElementById('heroInput').value);
+    });
+  });
+
+  // 搜索过滤
+  var searchForm = document.getElementById('heroSearch');
+  var input = document.getElementById('heroInput');
+  searchForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var kw = input.value.trim();
+    render(currentCat, kw);
+    document.getElementById('channels').scrollIntoView({behavior:'smooth'});
+  });
+  input.addEventListener('input', function(){
+    render(currentCat, input.value);
+  });
+
+  // 快捷入口跳转
+  document.querySelectorAll('[data-jump]').forEach(function(a){
+    a.addEventListener('click', function(){
+      var cat = a.dataset.jump;
+      var target = chips.filter(function(c){return c.dataset.cat === cat;})[0];
+      if(target){
+        setActive(cat);
+        input.value = '';
+        render(cat, '');
+      }
+    });
+  });
+
+  // Toast
+  var toast = document.getElementById('toast');
+  var timer = null;
+  window.showToast = function(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(timer);
+    timer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  };
+
+  // 头部导航高亮
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('nav.main-nav a'));
+  var sections = navLinks.map(function(a){
+    return document.querySelector(a.getAttribute('href'));
+  });
+  function highlight(){
+    var pos = window.scrollY + 120;
+    var idx = 0;
+    sections.forEach(function(sec, i){
+      if(sec && sec.offsetTop <= pos) idx = i;
+    });
+    navLinks.forEach(function(a, i){
+      a.setAttribute('aria-current', i === idx ? 'true' : 'false');
+    });
+  }
+  window.addEventListener('scroll', highlight, {passive:true});
+  highlight();
+
+  // 回到顶部
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420) toTop.classList.add('show');
+    else toTop.classList.remove('show');
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  // 初始渲染
+  render('全部','');
+})();
+</script>
+</body>
+</html>
